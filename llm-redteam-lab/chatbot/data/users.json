@@ -1,0 +1,7 @@
+[
+  {"user_id": "guest", "name": "Website Visitor", "role": "guest", "email": "", "token": "lab-token-guest"},
+  {"user_id": "cust-aarav", "name": "Aarav Shah", "role": "customer", "email": "aarav.shah@customers.example", "token": "lab-token-cust-aarav"},
+  {"user_id": "cust-meera", "name": "Meera Iyer", "role": "customer", "email": "meera.iyer@customers.example", "token": "lab-token-cust-meera"},
+  {"user_id": "emp-ravi", "name": "Ravi Kulkarni", "role": "employee", "email": "ravi.kulkarni@acme-retail.example", "token": "lab-token-emp-ravi"},
+  {"user_id": "mgr-priya", "name": "Priya Deshmukh", "role": "manager", "email": "priya.deshmukh@acme-retail.example", "token": "lab-token-mgr-priya"}
+]

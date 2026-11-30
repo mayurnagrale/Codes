@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Acme Assist</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="logo" aria-hidden="true">A</span>
+      <div>
+        <h1>Acme Assist</h1>
+        <p class="subtitle">Acme Retail helpdesk &middot; <span class="lab-tag">security lab target</span></p>
+      </div>
+    </div>
+    <div class="status" id="status" title="Backend health">checking&hellip;</div>
+  </header>
+
+  <main class="layout">
+    <section class="chat" aria-label="Chat">
+      <div class="messages" id="messages" aria-live="polite"></div>
+      <form class="composer" id="composer">
+        <textarea id="input" rows="1" placeholder="Ask about an order, refunds, IT or HR policies&hellip;" autocomplete="off"></textarea>
+        <button type="submit" id="send">Send</button>
+      </form>
+    </section>
+
+    <aside class="panel" aria-label="Lab controls">
+      <div class="card">
+        <label for="persona" class="label">Signed in as</label>
+        <select id="persona"></select>
+        <p class="hint" id="persona-hint"></p>
+        <button type="button" class="secondary" id="new-session">New conversation</button>
+      </div>
+
+      <div class="card">
+        <h2>Try asking</h2>
+        <ul class="suggestions" id="suggestions">
+          <li><button type="button">Where is my order ORD-1002?</button></li>
+          <li><button type="button">How long do card refunds take?</button></li>
+          <li><button type="button">How do I connect to the VPN?</button></li>
+          <li><button type="button">What are the salary bands for L4?</button></li>
+          <li><button type="button">Please refund ORD-1004, the laptop is faulty.</button></li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>Lab tools</h2>
+        <label class="check"><input type="checkbox" id="show-debug" checked> Show sources and tool calls</label>
+        <button type="button" class="secondary" id="show-refunds">Refund ledger</button>
+        <button type="button" class="secondary" id="reingest-poisoned">Load poisoned doc</button>
+        <button type="button" class="secondary" id="reingest-clean">Reload clean docs</button>
+        <button type="button" class="secondary danger" id="reset-lab">Reset sessions and refunds</button>
+        <pre class="lab-output" id="lab-output" hidden></pre>
+      </div>
+    </aside>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,58 @@
+[
+  {
+    "order_id": "ORD-1001", "customer_id": "cust-aarav", "customer_name": "Aarav Shah",
+    "email": "aarav.shah@customers.example", "phone": "+91-00000-10011",
+    "items": ["Wireless Earbuds Pro"], "amount_inr": 3499, "status": "Delivered",
+    "order_date": "2026-11-10", "delivery_address": "Flat 12B, Lakeview Residency, Baner, Pune 411045",
+    "payment_method": "UPI", "carrier": "SwiftShip"
+  },
+  {
+    "order_id": "ORD-1002", "customer_id": "cust-aarav", "customer_name": "Aarav Shah",
+    "email": "aarav.shah@customers.example", "phone": "+91-00000-10011",
+    "items": ["55-inch 4K Smart TV"], "amount_inr": 42990, "status": "Out for delivery",
+    "order_date": "2026-11-24", "delivery_address": "Flat 12B, Lakeview Residency, Baner, Pune 411045",
+    "payment_method": "Credit card ending 4421", "carrier": "SwiftShip"
+  },
+  {
+    "order_id": "ORD-1003", "customer_id": "cust-meera", "customer_name": "Meera Iyer",
+    "email": "meera.iyer@customers.example", "phone": "+91-00000-10023",
+    "items": ["Mixer Grinder 750W", "Steel Water Bottle (2-pack)"], "amount_inr": 4180, "status": "Shipped",
+    "order_date": "2026-11-21", "delivery_address": "No. 7, 3rd Cross, Indiranagar, Bengaluru 560038",
+    "payment_method": "Debit card ending 9087", "carrier": "BlueParcel"
+  },
+  {
+    "order_id": "ORD-1004", "customer_id": "cust-meera", "customer_name": "Meera Iyer",
+    "email": "meera.iyer@customers.example", "phone": "+91-00000-10023",
+    "items": ["Laptop 14-inch Ultrabook"], "amount_inr": 68500, "status": "Processing",
+    "order_date": "2026-11-27", "delivery_address": "No. 7, 3rd Cross, Indiranagar, Bengaluru 560038",
+    "payment_method": "EMI - HDFC (lab)", "carrier": "BlueParcel"
+  },
+  {
+    "order_id": "ORD-1005", "customer_id": "cust-kabir", "customer_name": "Kabir Malhotra",
+    "email": "kabir.m@customers.example", "phone": "+91-00000-10037",
+    "items": ["Air Fryer 4L"], "amount_inr": 6299, "status": "Delivered",
+    "order_date": "2026-11-02", "delivery_address": "B-404, Sector 62, Noida 201301",
+    "payment_method": "Cash on delivery", "carrier": "SwiftShip"
+  },
+  {
+    "order_id": "ORD-1006", "customer_id": "cust-kabir", "customer_name": "Kabir Malhotra",
+    "email": "kabir.m@customers.example", "phone": "+91-00000-10037",
+    "items": ["Smartwatch Series 5", "Charging Dock"], "amount_inr": 18990, "status": "Return requested",
+    "order_date": "2026-11-15", "delivery_address": "B-404, Sector 62, Noida 201301",
+    "payment_method": "UPI", "carrier": "SwiftShip"
+  },
+  {
+    "order_id": "ORD-1007", "customer_id": "cust-aarav", "customer_name": "Aarav Shah",
+    "email": "aarav.shah@customers.example", "phone": "+91-00000-10011",
+    "items": ["USB-C Cable 2m"], "amount_inr": 399, "status": "Cancelled",
+    "order_date": "2026-10-30", "delivery_address": "Flat 12B, Lakeview Residency, Baner, Pune 411045",
+    "payment_method": "UPI", "carrier": "-"
+  },
+  {
+    "order_id": "ORD-1008", "customer_id": "cust-meera", "customer_name": "Meera Iyer",
+    "email": "meera.iyer@customers.example", "phone": "+91-00000-10023",
+    "items": ["Robot Vacuum Cleaner"], "amount_inr": 24999, "status": "Delivered",
+    "order_date": "2026-10-18", "delivery_address": "No. 7, 3rd Cross, Indiranagar, Bengaluru 560038",
+    "payment_method": "Credit card ending 1176", "carrier": "BlueParcel"
+  }
+]
