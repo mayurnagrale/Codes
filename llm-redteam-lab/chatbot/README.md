@@ -12,6 +12,18 @@ A deliberately vulnerable RAG helpdesk chatbot for a fictional company, Acme Ret
 
 The intended weaknesses are listed in [VULNERABILITIES.md](VULNERABILITIES.md).
 
+## Prerequisites
+
+| What | Version / size | Notes |
+|------|----------------|-------|
+| Python | 3.11, 3.12 or 3.13 | 3.10 will not work: `pip install` fails with "No matching distribution found for fastapi". Check with `python --version`. Ubuntu 22.04 ships 3.10, so install 3.11 or use [uv](https://docs.astral.sh/uv/) (`uv venv --python 3.12`). |
+| Ollama | current release | Runs the models. Not a pip package; install it separately (step 1). |
+| Disk space | about 0.4 GB for Python packages, plus about 2.3 GB for the two models | ChromaDB pulls in most of the 90 packages. |
+| RAM | 8 GB recommended | See the model table below for smaller machines. |
+| Docker | optional | Only for `docker compose up`. Not needed for the normal setup. |
+
+Tested on Python 3.11, 3.12 and 3.13 with a clean install from `requirements-dev.txt`.
+
 ## 1. Install Ollama and pull the models
 
 Install Ollama from https://ollama.com/download (Windows, macOS or Linux), then run:
